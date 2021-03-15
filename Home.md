@@ -5,12 +5,27 @@ Chapters 2, 3
 Chapter 3
 
 ![](https://github.com/funkywidget/Geometries-of-Space/blob/main/20201222_194132.webp)
+
+Chapter 3
+
 ![](https://github.com/funkywidget/Geometries-of-Space/blob/main/20201223_195742.webp)
 
 Chapter 4
 
 ![](https://github.com/funkywidget/Geometries-of-Space/blob/main/20201230_194246.webp)
+
+Chapter 4
+
 ![](https://github.com/funkywidget/Geometries-of-Space/blob/main/20210101_154141.webp)
+
+Chapter 4
+
 ![](https://github.com/funkywidget/Geometries-of-Space/blob/main/20210110_161447.webp)
+
+Chapter 4
+
 ![](https://github.com/funkywidget/Geometries-of-Space/blob/main/20210131_141021.webp)
+
+Chapter 4
+
 ![](https://github.com/funkywidget/Geometries-of-Space/blob/main/20210311_201402.webp)
