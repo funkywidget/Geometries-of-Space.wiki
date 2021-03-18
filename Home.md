@@ -20,12 +20,12 @@ Chapter 4
 
 Chapter 4
 
-![](https://github.com/funkywidget/Geometries-of-Space/blob/main/20210110_161447.webp)
-
-Chapter 4
-
 ![](https://github.com/funkywidget/Geometries-of-Space/blob/main/20210131_141021.webp)
 
 Chapter 4
 
 ![](https://github.com/funkywidget/Geometries-of-Space/blob/main/20210311_201402.webp)
+
+Chapter 4
+
+![](https://github.com/funkywidget/Geometries-of-Space/blob/main/20210110_161447.webp)
