@@ -34,3 +34,31 @@ Chapter 4
 Chapter 4
 
 ![](https://github.com/funkywidget/Geometries-of-Space/blob/main/20210110_161447.webp)
+
+Chapter 5
+
+![](https://github.com/funkywidget/Geometries-of-Space/blob/main/20210503_092914.jpg)
+
+Chapter 5
+
+![](https://github.com/funkywidget/Geometries-of-Space/blob/main/20210503_092952.jpg)
+
+Chapter 5
+
+![](https://github.com/funkywidget/Geometries-of-Space/blob/main/20210503_093011.jpg)
+
+Chapter 5
+
+![](https://github.com/funkywidget/Geometries-of-Space/blob/main/20210503_093024.jpg)
+
+Chapter 5
+
+![](https://github.com/funkywidget/Geometries-of-Space/blob/main/20210503_093043.jpg)
+
+Chapter 5
+
+![](https://github.com/funkywidget/Geometries-of-Space/blob/main/20210503_093056.jpg)
+
+Chapter 5
+
+![](https://github.com/funkywidget/Geometries-of-Space/blob/main/20210503_093110.jpg)
